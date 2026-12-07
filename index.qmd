@@ -1,10 +1,23 @@
 ---
-title: "about me"
-subtitle: "my data science portfolio"
-# use quarto markdown to 
+title: "About Me"
+subtitle: "Cedric Martin | Business Analytics student at BYU–Idaho"
 ---
 
-# Title 1 Header
-## Title 2 Header
+I'm a Business Analytics student at Brigham Young University–Idaho with a minor in Data Science, graduating in Fall 2027. I pair financial modeling (DCF, company valuation) with Python, SQL and Power BI to turn financial and business data into clear, decision-ready analysis.
 
-[MarkDown Basics](https://quarto.org/docs/authoring/markdown-basics.html#links-images)
+## What I'm working toward
+
+I'm seeking **FP&A, financial analyst and data analyst** roles.
+
+## What I do now
+
+- **Business Analyst Intern at Finsibility Inc.:** customer research, product gap analysis and competitor pricing reviews for the CEO and CFO
+- **Junior Analyst in the BYU–Idaho Investment Society:** built a 10-year DCF valuation of RTX Corporation
+- **Economics Teaching Assistant (ECON 201) and Python Tutor (CSE 110/111)** at BYU–Idaho
+
+I served two years as a missionary in Barranquilla, Colombia, and speak Spanish fluently.
+
+## Learn more
+
+- [View my resume](resume.qmd) for my full experience, projects and skills
+- [LinkedIn](https://www.linkedin.com/in/cedricmartin24) | [GitHub](https://github.com/Cedricamartin02)

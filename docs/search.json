@@ -1,360 +1,65 @@
 [
   {
-    "objectID": "story_telling.html",
-    "href": "story_telling.html",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Story Telling"
-    ]
-  },
-  {
-    "objectID": "story_telling.html#title-2-header",
-    "href": "story_telling.html#title-2-header",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Story Telling"
-    ]
-  },
-  {
-    "objectID": "Story_Telling/project2.html",
-    "href": "Story_Telling/project2.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Story Telling",
-      "Project 2"
-    ]
-  },
-  {
     "objectID": "resume.html",
     "href": "resume.html",
-    "title": "Cedric Martin’s Resume",
+    "title": "Cedric Martin",
     "section": "",
-    "text": "Business Analytics student | Data Science minor | Aspiring FP&A / Data Analyst\n\ncedricamartin02@gmail.com | LinkedIn | GitHub\n\n\n\nBusiness Analytics student pairing financial modeling (DCF, company valuation) with Python, SQL and Power BI to turn financial and business data into clear, decision-ready analysis. Seeking FP&A, financial analyst and data analyst roles.\n\n\n\nAnalytics & programming: Python (pandas, Polars, Flask), SQL (MySQL, SQLite), R\nBI & reporting: Power BI (DAX, Power Query), Tableau, Excel, Quarto\nFinance: Financial modeling, DCF valuation, sensitivity analysis, quality-of-earnings analysis, Bloomberg Terminal\nTools: Git/GitHub\nLanguages: English (native), Spanish (fluent)\n\n\n\n\nFinancial modeling and valuation, business analytics, data visualization\n\n\n\n\nExpected Fall 2027 Brigham Young University–Idaho, Rexburg, ID\n\nB.S. Business Analytics, Minor in Data Science\nInvestment Society (Junior Analyst), Data Science Society\nRelevant coursework: Financial & Managerial Accounting, Business Analytics, Business Spreadsheet Analysis, SQL, Intermediate Statistics, Statistics with R, Python Programming\n\n\n\n\nSep 2026 - Present BYU–Idaho Investment Society, Junior Analyst\n\nBuilt a 10-year unlevered DCF of RTX Corporation (NYSE: RTX) with probability-weighted bear/base/bull scenarios, an 8.2% WACC and a WACC × terminal-growth sensitivity table\nAuthored a 14-slide pitch with a Sell/Avoid recommendation: $177 weighted intrinsic value vs. a $199 share price, with a $151 buy price after a 15% margin of safety\nRan a quality-of-earnings review separating owner earnings from adjusted EPS, alongside a peer P/E comparison and ESG screen, using Bloomberg Terminal, SEC filings and Morningstar\n\nSep 2026 - Present Finsibility Inc., Business Analyst Intern, Rexburg, ID\n\nWrote a customer-insights report for the CEO and CFO from ~30 personal demos and a 38-person campus demo, finding that onboarding friction, not price, was limiting adoption\nRan a product gap analysis (11 of 18 feature requests already built) and a 6-competitor pricing review, ranking 10 recommended actions by impact and effort\nScripted and narrated a student-loan payoff demo ($35K, 6% APR, 60 months); its LinkedIn post earned 348 impressions\nBuilt a briefing deck applying the AARRR funnel to define growth stages from outreach to paid conversion\n\nSep 2026 - Present BYU–Idaho, Python Tutor (CSE 110/111)\n\nTutor 2–3 hours weekly, reviewing and debugging student code (functions, data structures, testing)\nCreated a library of reusable lesson materials to structure tutoring sessions\n\nDec 2025 - Present BYU–Idaho, Economics Teaching Assistant (ECON 201)\n\nBuilt AI-assisted grading workflows, cutting weekly admin work by an estimated 35–40%\nSupported ~60–90 students across 3 semesters and taught ECON 201 sessions as a substitute instructor\nCoach students on resumes and LinkedIn profiles\n\nJun 2025 - Nov 2025 Melaleuca, Customer Service Representative\n\nEarned Star Performer recognition with a perfect score on a 30-point customer service evaluation\n\nJul 2022 - Jul 2024 The Church of Jesus Christ of Latter-day Saints, Full-time Volunteer Missionary, Barranquilla, Colombia\n\nAs Zone Leader, led quarterly trainings for 20+ missionaries and reported performance insights to mission leaders\nDeveloped fluent Spanish through two years of daily conversation, teaching and service\n\n\n\n\nIn progress SEC Financial Data Pipeline (Python, pandas, SEC EDGAR API) — Pulls 5 years of 10-K net income for any ticker from SEC filings into Excel; expanding to more financial metrics\nPower BI Dashboards (Power BI, DAX)\n\nSales & Pricing Strategy: Built a 5-page report on $21.5M in sales that traced a –$925K Hobbies revenue decline to ineffective price cuts and recommended pricing, inventory and seasonal promotion changes\nMutual Fund Analysis: Screened 10,000+ funds on volatility, beta and 3/5/10-year returns; recommended a 5-fund portfolio\nAdventureWorks Sales Dashboard (2025): Built an interactive DAX dashboard analyzing revenue, profit margins and regional sales\n\nScreen Time vs. Mental Health Analysis (R, tidyverse, ggplot2) — Ran ANOVA tests on 481 survey responses and found daily social media time was significantly associated with all six measures studied, including depression, anxiety and sleep (p &lt; 0.01)\nBudget Generator & Finance Analyzer (Python, Flask, SQLite, pandas, Chart.js) — Built an installable web app that imports CSV, Excel and OFX bank exports, auto-categorizes spending, and builds monthly budgets with a savings goal and budget-vs-actual alerts\nCedHealth (Python, Flask, SQLite, Chart.js, REST APIs) — Built a health and nutrition tracking web app with meal and weight logging, nutrition lookups from the Nutritionix, USDA and Open Food Facts APIs, and calorie and weight charts\nE-Commerce Relational Database (MySQL) — Designed a 7-table schema (customers, orders, order items, products, inventory, stores) with keys and constraints, plus SQL for category revenue, customer lifetime value and low-stock alerts\nUniversity Database (ITM 111) (MySQL) — Built an 8-table database (colleges, courses, sections, enrollments) with join and aggregate queries"
+    "text": "cedricamartin02@gmail.com | LinkedIn | GitHub"
   },
   {
     "objectID": "resume.html#summary",
     "href": "resume.html#summary",
-    "title": "Cedric Martin’s Resume",
-    "section": "",
-    "text": "Business Analytics student pairing financial modeling (DCF, company valuation) with Python, SQL and Power BI to turn financial and business data into clear, decision-ready analysis. Seeking FP&A, financial analyst and data analyst roles.\n\n\n\nAnalytics & programming: Python (pandas, Polars, Flask), SQL (MySQL, SQLite), R\nBI & reporting: Power BI (DAX, Power Query), Tableau, Excel, Quarto\nFinance: Financial modeling, DCF valuation, sensitivity analysis, quality-of-earnings analysis, Bloomberg Terminal\nTools: Git/GitHub\nLanguages: English (native), Spanish (fluent)\n\n\n\n\nFinancial modeling and valuation, business analytics, data visualization"
+    "title": "Cedric Martin",
+    "section": "Summary",
+    "text": "Summary\nBusiness Analytics student pairing financial modeling (DCF, company valuation) with Python, SQL and Power BI to turn financial and business data into clear, decision-ready analysis. Seeking FP&A, financial analyst and data analyst roles.\n\nSkills\n\nAnalytics & programming: Python (pandas, Polars, Flask), SQL (MySQL, SQLite), R\nBI & reporting: Power BI (DAX, Power Query), Tableau, Excel, Quarto\nFinance: Financial modeling, DCF valuation, sensitivity analysis, quality-of-earnings analysis, Bloomberg Terminal\nTools: Git/GitHub\nLanguages: English (native), Spanish (fluent)\n\n\n\nInterests\nFinancial modeling and valuation, business analytics, data visualization"
   },
   {
     "objectID": "resume.html#education",
     "href": "resume.html#education",
-    "title": "Cedric Martin’s Resume",
-    "section": "",
-    "text": "Expected Fall 2027 Brigham Young University–Idaho, Rexburg, ID\n\nB.S. Business Analytics, Minor in Data Science\nInvestment Society (Junior Analyst), Data Science Society\nRelevant coursework: Financial & Managerial Accounting, Business Analytics, Business Spreadsheet Analysis, SQL, Intermediate Statistics, Statistics with R, Python Programming"
+    "title": "Cedric Martin",
+    "section": "Education",
+    "text": "Education\nExpected Fall 2027 Brigham Young University–Idaho, Rexburg, ID\n\nB.S. Business Analytics, Minor in Data Science\nInvestment Society (Junior Analyst), Data Science Society\nRelevant coursework: Financial & Managerial Accounting, Business Analytics, Business Spreadsheet Analysis, SQL, Intermediate Statistics, Statistics with R, Python Programming"
   },
   {
     "objectID": "resume.html#experience",
     "href": "resume.html#experience",
-    "title": "Cedric Martin’s Resume",
-    "section": "",
-    "text": "Sep 2026 - Present BYU–Idaho Investment Society, Junior Analyst\n\nBuilt a 10-year unlevered DCF of RTX Corporation (NYSE: RTX) with probability-weighted bear/base/bull scenarios, an 8.2% WACC and a WACC × terminal-growth sensitivity table\nAuthored a 14-slide pitch with a Sell/Avoid recommendation: $177 weighted intrinsic value vs. a $199 share price, with a $151 buy price after a 15% margin of safety\nRan a quality-of-earnings review separating owner earnings from adjusted EPS, alongside a peer P/E comparison and ESG screen, using Bloomberg Terminal, SEC filings and Morningstar\n\nSep 2026 - Present Finsibility Inc., Business Analyst Intern, Rexburg, ID\n\nWrote a customer-insights report for the CEO and CFO from ~30 personal demos and a 38-person campus demo, finding that onboarding friction, not price, was limiting adoption\nRan a product gap analysis (11 of 18 feature requests already built) and a 6-competitor pricing review, ranking 10 recommended actions by impact and effort\nScripted and narrated a student-loan payoff demo ($35K, 6% APR, 60 months); its LinkedIn post earned 348 impressions\nBuilt a briefing deck applying the AARRR funnel to define growth stages from outreach to paid conversion\n\nSep 2026 - Present BYU–Idaho, Python Tutor (CSE 110/111)\n\nTutor 2–3 hours weekly, reviewing and debugging student code (functions, data structures, testing)\nCreated a library of reusable lesson materials to structure tutoring sessions\n\nDec 2025 - Present BYU–Idaho, Economics Teaching Assistant (ECON 201)\n\nBuilt AI-assisted grading workflows, cutting weekly admin work by an estimated 35–40%\nSupported ~60–90 students across 3 semesters and taught ECON 201 sessions as a substitute instructor\nCoach students on resumes and LinkedIn profiles\n\nJun 2025 - Nov 2025 Melaleuca, Customer Service Representative\n\nEarned Star Performer recognition with a perfect score on a 30-point customer service evaluation\n\nJul 2022 - Jul 2024 The Church of Jesus Christ of Latter-day Saints, Full-time Volunteer Missionary, Barranquilla, Colombia\n\nAs Zone Leader, led quarterly trainings for 20+ missionaries and reported performance insights to mission leaders\nDeveloped fluent Spanish through two years of daily conversation, teaching and service"
+    "title": "Cedric Martin",
+    "section": "Experience",
+    "text": "Experience\nSep 2026 - Present BYU–Idaho Investment Society, Junior Analyst\n\nBuilt a 10-year unlevered DCF of RTX Corporation (NYSE: RTX) with probability-weighted bear/base/bull scenarios, an 8.2% WACC and a WACC × terminal-growth sensitivity table\nAuthored a 14-slide pitch with a Sell/Avoid recommendation: $177 weighted intrinsic value vs. a $199 share price, with a $151 buy price after a 15% margin of safety\nRan a quality-of-earnings review separating owner earnings from adjusted EPS, alongside a peer P/E comparison and ESG screen, using Bloomberg Terminal, SEC filings and Morningstar\n\nSep 2026 - Present Finsibility Inc., Business Analyst Intern, Rexburg, ID\n\nWrote a customer-insights report for the CEO and CFO from ~30 personal demos and a 38-person campus demo, finding that onboarding friction, not price, was limiting adoption\nRan a product gap analysis (11 of 18 feature requests already built) and a 6-competitor pricing review, ranking 10 recommended actions by impact and effort\nScripted and narrated a student-loan payoff demo ($35K, 6% APR, 60 months); its LinkedIn post earned 348 impressions\nBuilt a briefing deck applying the AARRR funnel to define growth stages from outreach to paid conversion\n\nSep 2026 - Present BYU–Idaho, Python Tutor (CSE 110/111)\n\nTutor 2–3 hours weekly, reviewing and debugging student code (functions, data structures, testing)\nCreated a library of reusable lesson materials to structure tutoring sessions\n\nDec 2025 - Present BYU–Idaho, Economics Teaching Assistant (ECON 201)\n\nBuilt AI-assisted grading workflows, cutting weekly admin work by an estimated 35–40%\nSupported ~60–90 students across 3 semesters and taught ECON 201 sessions as a substitute instructor\nCoach students on resumes and LinkedIn profiles\n\nJun 2025 - Nov 2025 Melaleuca, Customer Service Representative\n\nEarned Star Performer recognition with a perfect score on a 30-point customer service evaluation\n\nJul 2022 - Jul 2024 The Church of Jesus Christ of Latter-day Saints, Full-time Volunteer Missionary, Barranquilla, Colombia\n\nAs Zone Leader, led quarterly trainings for 20+ missionaries and reported performance insights to mission leaders\nDeveloped fluent Spanish through two years of daily conversation, teaching and service"
   },
   {
     "objectID": "resume.html#projects",
     "href": "resume.html#projects",
-    "title": "Cedric Martin’s Resume",
-    "section": "",
-    "text": "In progress SEC Financial Data Pipeline (Python, pandas, SEC EDGAR API) — Pulls 5 years of 10-K net income for any ticker from SEC filings into Excel; expanding to more financial metrics\nPower BI Dashboards (Power BI, DAX)\n\nSales & Pricing Strategy: Built a 5-page report on $21.5M in sales that traced a –$925K Hobbies revenue decline to ineffective price cuts and recommended pricing, inventory and seasonal promotion changes\nMutual Fund Analysis: Screened 10,000+ funds on volatility, beta and 3/5/10-year returns; recommended a 5-fund portfolio\nAdventureWorks Sales Dashboard (2025): Built an interactive DAX dashboard analyzing revenue, profit margins and regional sales\n\nScreen Time vs. Mental Health Analysis (R, tidyverse, ggplot2) — Ran ANOVA tests on 481 survey responses and found daily social media time was significantly associated with all six measures studied, including depression, anxiety and sleep (p &lt; 0.01)\nBudget Generator & Finance Analyzer (Python, Flask, SQLite, pandas, Chart.js) — Built an installable web app that imports CSV, Excel and OFX bank exports, auto-categorizes spending, and builds monthly budgets with a savings goal and budget-vs-actual alerts\nCedHealth (Python, Flask, SQLite, Chart.js, REST APIs) — Built a health and nutrition tracking web app with meal and weight logging, nutrition lookups from the Nutritionix, USDA and Open Food Facts APIs, and calorie and weight charts\nE-Commerce Relational Database (MySQL) — Designed a 7-table schema (customers, orders, order items, products, inventory, stores) with keys and constraints, plus SQL for category revenue, customer lifetime value and low-stock alerts\nUniversity Database (ITM 111) (MySQL) — Built an 8-table database (colleges, courses, sections, enrollments) with join and aggregate queries"
-  },
-  {
-    "objectID": "Machine_Learning/project3.html",
-    "href": "Machine_Learning/project3.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Machine Learning",
-      "Project 3"
-    ]
-  },
-  {
-    "objectID": "Machine_Learning/project1.html",
-    "href": "Machine_Learning/project1.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Machine Learning",
-      "Project 1"
-    ]
-  },
-  {
-    "objectID": "full_stack.html",
-    "href": "full_stack.html",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Full Stack"
-    ]
-  },
-  {
-    "objectID": "full_stack.html#title-2-header",
-    "href": "full_stack.html#title-2-header",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Full Stack"
-    ]
-  },
-  {
-    "objectID": "Full_Stack/project1.html",
-    "href": "Full_Stack/project1.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Full Stack",
-      "Project 1"
-    ]
-  },
-  {
-    "objectID": "competition.html",
-    "href": "competition.html",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Competitions",
-      "Competition"
-    ]
-  },
-  {
-    "objectID": "competition.html#title-2-header",
-    "href": "competition.html#title-2-header",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Competitions",
-      "Competition"
-    ]
-  },
-  {
-    "objectID": "Competition/project2.html",
-    "href": "Competition/project2.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Competitions",
-      "Project 2"
-    ]
-  },
-  {
-    "objectID": "Cleansing_Projects/project3.html",
-    "href": "Cleansing_Projects/project3.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Data Cleansing",
-      "Project 3"
-    ]
-  },
-  {
-    "objectID": "Cleansing_Projects/project1.html",
-    "href": "Cleansing_Projects/project1.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Data Cleansing",
-      "Project 1"
-    ]
-  },
-  {
-    "objectID": "Cleansing_Exploration/project2.html",
-    "href": "Cleansing_Exploration/project2.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Data Exploration",
-      "Project 2"
-    ]
-  },
-  {
-    "objectID": "cleansing.html",
-    "href": "cleansing.html",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Data Cleansing"
-    ]
-  },
-  {
-    "objectID": "cleansing.html#title-2-header",
-    "href": "cleansing.html#title-2-header",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Data Cleansing"
-    ]
-  },
-  {
-    "objectID": "Cleansing_Exploration/project1.html",
-    "href": "Cleansing_Exploration/project1.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Data Exploration",
-      "Project 1"
-    ]
-  },
-  {
-    "objectID": "Cleansing_Exploration/project3.html",
-    "href": "Cleansing_Exploration/project3.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Data Exploration",
-      "Project 3"
-    ]
-  },
-  {
-    "objectID": "Cleansing_Projects/project2.html",
-    "href": "Cleansing_Projects/project2.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Data Cleansing",
-      "Project 2"
-    ]
-  },
-  {
-    "objectID": "Competition/project1.html",
-    "href": "Competition/project1.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Competitions",
-      "Project 1"
-    ]
-  },
-  {
-    "objectID": "Competition/project3.html",
-    "href": "Competition/project3.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Competitions",
-      "Project 3"
-    ]
-  },
-  {
-    "objectID": "exploration.html",
-    "href": "exploration.html",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Data Exploration"
-    ]
-  },
-  {
-    "objectID": "exploration.html#title-2-header",
-    "href": "exploration.html#title-2-header",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Data Exploration"
-    ]
-  },
-  {
-    "objectID": "Full_Stack/project2.html",
-    "href": "Full_Stack/project2.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Full Stack",
-      "Project 2"
-    ]
+    "title": "Cedric Martin",
+    "section": "Projects",
+    "text": "Projects\nIn progress SEC Financial Data Pipeline (Python, pandas, SEC EDGAR API) — Pulls 5 years of 10-K net income for any ticker from SEC filings into Excel; expanding to more financial metrics\nPower BI Dashboards (Power BI, DAX)\n\nSales & Pricing Strategy: Built a 5-page report on $21.5M in sales that traced a –$925K Hobbies revenue decline to ineffective price cuts and recommended pricing, inventory and seasonal promotion changes\nMutual Fund Analysis: Screened 10,000+ funds on volatility, beta and 3/5/10-year returns; recommended a 5-fund portfolio\nAdventureWorks Sales Dashboard (2025): Built an interactive DAX dashboard analyzing revenue, profit margins and regional sales\n\nScreen Time vs. Mental Health Analysis (R, tidyverse, ggplot2) — Ran ANOVA tests on 481 survey responses and found daily social media time was significantly associated with all six measures studied, including depression, anxiety and sleep (p &lt; 0.01)\nBudget Generator & Finance Analyzer (Python, Flask, SQLite, pandas, Chart.js) — Built an installable web app that imports CSV, Excel and OFX bank exports, auto-categorizes spending, and builds monthly budgets with a savings goal and budget-vs-actual alerts\nCedHealth (Python, Flask, SQLite, Chart.js, REST APIs) — Built a health and nutrition tracking web app with meal and weight logging, nutrition lookups from the Nutritionix, USDA and Open Food Facts APIs, and calorie and weight charts\nE-Commerce Relational Database (MySQL) — Designed a 7-table schema (customers, orders, order items, products, inventory, stores) with keys and constraints, plus SQL for category revenue, customer lifetime value and low-stock alerts\nUniversity Database (ITM 111) (MySQL) — Built an 8-table database (colleges, courses, sections, enrollments) with join and aggregate queries"
   },
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "about me",
+    "title": "About Me",
     "section": "",
-    "text": "MarkDown Basics"
+    "text": "I’m a Business Analytics student at Brigham Young University–Idaho with a minor in Data Science, graduating in Fall 2027. I pair financial modeling (DCF, company valuation) with Python, SQL and Power BI to turn financial and business data into clear, decision-ready analysis."
   },
   {
-    "objectID": "index.html#title-2-header",
-    "href": "index.html#title-2-header",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics"
+    "objectID": "index.html#what-im-working-toward",
+    "href": "index.html#what-im-working-toward",
+    "title": "About Me",
+    "section": "What I’m working toward",
+    "text": "What I’m working toward\nI’m seeking FP&A, financial analyst and data analyst roles."
   },
   {
-    "objectID": "Machine_Learning/project2.html",
-    "href": "Machine_Learning/project2.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Machine Learning",
-      "Project 2"
-    ]
+    "objectID": "index.html#what-i-do-now",
+    "href": "index.html#what-i-do-now",
+    "title": "About Me",
+    "section": "What I do now",
+    "text": "What I do now\n\nBusiness Analyst Intern at Finsibility Inc.: customer research, product gap analysis and competitor pricing reviews for the CEO and CFO\nJunior Analyst in the BYU–Idaho Investment Society: built a 10-year DCF valuation of RTX Corporation\nEconomics Teaching Assistant (ECON 201) and Python Tutor (CSE 110/111) at BYU–Idaho\n\nI served two years as a missionary in Barranquilla, Colombia, and speak Spanish fluently."
   },
   {
-    "objectID": "ml.html",
-    "href": "ml.html",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Machine Learning"
-    ]
-  },
-  {
-    "objectID": "ml.html#title-2-header",
-    "href": "ml.html#title-2-header",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Machine Learning"
-    ]
-  },
-  {
-    "objectID": "Story_Telling/project1.html",
-    "href": "Story_Telling/project1.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Story Telling",
-      "Project 1"
-    ]
-  },
-  {
-    "objectID": "Story_Telling/project3.html",
-    "href": "Story_Telling/project3.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Story Telling",
-      "Project 3"
-    ]
+    "objectID": "index.html#learn-more",
+    "href": "index.html#learn-more",
+    "title": "About Me",
+    "section": "Learn more",
+    "text": "Learn more\n\nView my resume for my full experience, projects and skills\nLinkedIn | GitHub"
   }
 ]

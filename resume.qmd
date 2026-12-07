@@ -1,8 +1,7 @@
 ---
-title: "Cedric Martin's Resume"
+title: "Cedric Martin"
+subtitle: "Business Analytics student | Data Science minor | Aspiring FP&A / Data Analyst"
 ---
-# Cedric Martin
-Business Analytics student | Data Science minor | Aspiring FP&A / Data Analyst
 
 <div id="webaddress">
 <a href="mailto:cedricamartin02@gmail.com">cedricamartin02@gmail.com</a>
@@ -100,5 +99,3 @@ __CedHealth__ (Python, Flask, SQLite, Chart.js, REST APIs) — Built a health an
 __E-Commerce Relational Database__ (MySQL) — Designed a 7-table schema (customers, orders, order items, products, inventory, stores) with keys and constraints, plus SQL for category revenue, customer lifetime value and low-stock alerts
 
 __University Database (ITM 111)__ (MySQL) — Built an 8-table database (colleges, courses, sections, enrollments) with join and aggregate queries
-
-<!-- TODO: link each project to its GitHub repo, LinkedIn post or portfolio page -->
