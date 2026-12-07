@@ -3,18 +3,20 @@ project:
   output-dir: docs
 
 website:
-  title: "Your_Name - Data Science Portfolio"
+  title: "Cedric Martin - Analytics Portfolio"
   favicon: Images/favicon.png
   back-to-top-navigation: true
-  repo-url: https://github.com/username/username.github.io
+  repo-url: https://github.com/Cedricamartin02/analytics-portfolio
   #repo-actions: [issue] #if you want to allow others to report issues on your site uncomment this line
 
-  page-footer: 
+  page-footer:
     border: true
-    left: "Your_Name 2024©"
-    right: 
+    left: "Cedric Martin 2026©"
+    right:
       - icon: linkedin
-        href: Your_LinkedIn_URL
+        href: https://www.linkedin.com/in/cedricmartin24
+      - icon: github
+        href: https://github.com/Cedricamartin02
 
   navbar:
     background: primary
